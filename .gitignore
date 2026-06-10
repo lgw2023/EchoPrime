@@ -2,3 +2,6 @@ model_data/
 .ipynb_checkpoints/
 *.pyc
 saved_embeddings/*
+.venv/
+__MACOSX/
+.DS_Store
